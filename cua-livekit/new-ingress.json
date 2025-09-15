@@ -1,0 +1,7 @@
+{
+  "name": "CUA Stream",
+  "roomName": "cua-desktop",
+  "participantIdentity": "cua-user",
+  "participantName": "CUA Desktop",
+  "enableTranscoding": true
+}

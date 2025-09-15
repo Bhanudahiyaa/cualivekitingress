@@ -1,0 +1,150 @@
+QA CRAWL REPORT
+===============
+
+CRAWL STATISTICS
+----------------
+Target URL: https://zineps.com
+Total Pages Visited: 15
+Total Pages Found: 56
+Coverage Percentage: 26.8%
+Errors Found: 2
+Captchas Encountered: 2
+Strategy Switches: 0
+Duration: 851.08 seconds
+
+ERROR BREAKDOWN
+---------------
+captcha: 2
+
+PAGE DETAILS
+------------
+URL: https://www.zineps.ai/
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 41
+External Links: 11
+Visited At: 2025-09-14T22:48:38.831388
+--------------------------------------------------
+URL: https://www.zineps.ai/shipping
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 2
+External Links: 6
+Visited At: 2025-09-14T22:49:43.855814
+--------------------------------------------------
+URL: https://www.zineps.ai/returns
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 2
+External Links: 6
+Visited At: 2025-09-14T22:50:54.448105
+--------------------------------------------------
+URL: https://www.zineps.ai/ai-shipping-intelligence
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 2
+External Links: 6
+Visited At: 2025-09-14T22:52:02.191639
+--------------------------------------------------
+URL: https://www.zineps.ai/partnerships
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 2
+External Links: 6
+Visited At: 2025-09-14T22:53:11.936927
+--------------------------------------------------
+URL: https://www.zineps.ai/support
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 2
+External Links: 6
+Visited At: 2025-09-14T22:54:22.842184
+--------------------------------------------------
+URL: https://www.zineps.ai/integrations#marketplaces
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 2
+External Links: 6
+Visited At: 2025-09-14T22:55:29.916965
+--------------------------------------------------
+URL: https://www.zineps.ai/integrations#carriers
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 0
+External Links: 6
+Visited At: 2025-09-14T22:56:36.860959
+--------------------------------------------------
+URL: https://www.zineps.ai/pricing
+Title: Zineps
+Status: error
+Depth: 0
+Error: captcha - Captcha detected on page
+Internal Links: 0
+External Links: 0
+Visited At: 2025-09-14T22:56:46.050026
+--------------------------------------------------
+URL: https://www.zineps.ai/knowledge-base
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 5
+External Links: 7
+Visited At: 2025-09-14T22:57:50.319390
+--------------------------------------------------
+URL: https://www.zineps.ai/
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 0
+External Links: 11
+Visited At: 2025-09-14T22:59:01.769535
+--------------------------------------------------
+URL: https://www.zineps.ai/#
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 2
+External Links: 11
+Visited At: 2025-09-14T23:00:10.999945
+--------------------------------------------------
+URL: https://www.zineps.ai/knowledge-base/api-docs
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 12
+External Links: 7
+Visited At: 2025-09-14T23:01:18.481234
+--------------------------------------------------
+URL: https://www.zineps.ai/contact
+Title: Zineps
+Status: success
+Depth: 0
+Internal Links: 3
+External Links: 8
+Visited At: 2025-09-14T23:02:27.337618
+--------------------------------------------------
+URL: https://www.zineps.ai/pricing
+Title: Zineps
+Status: error
+Depth: 1
+Error: captcha - Captcha detected on page
+Internal Links: 0
+External Links: 0
+Visited At: 2025-09-14T23:02:39.440353
+--------------------------------------------------
+
+QA RECOMMENDATIONS
+------------------
+1. Review and fix the errors found during crawling
+2. Consider implementing captcha bypass or alternative testing methods
+3. Increase crawl depth or max steps to improve coverage
+4. Review the crawl graph to identify critical paths
+5. Test the identified error pages manually

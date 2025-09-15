@@ -1,0 +1,171 @@
+2025-09-14 11:39:56,035 - {
+  "step_number": 1,
+  "timestamp": "2025-09-14T11:39:56.020873",
+  "action": {
+    "type": "click",
+    "target": "a:contains('')",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Action failed: Message: invalid selector: An invalid or illegal selector was specified\n  (Session info: chrome=140.0.7339.133); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception\nStacktrace:\n0   chromedriver                        0x000000010524f674 cxxbridge1$str$ptr + 2882776\n1   chromedriver                        0x00000001052475a0 cxxbridge1$str$ptr + 2849796\n2   chromedriver                        0x0000000104d710dc _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73436\n3   chromedriver                        0x0000000104d76d94 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 97172\n4   chromedriver                        0x0000000104d790d8 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106200\n5   chromedriver                        0x0000000104d79180 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106368\n6   chromedriver                        0x0000000104db8044 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 364100\n7   chromedriver                        0x0000000104df966c _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631916\n8   chromedriver                        0x0000000104dac130 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315184\n9   chromedriver                        0x0000000105213ba4 cxxbridge1$str$ptr + 2638344\n10  chromedriver                        0x0000000105216dbc cxxbridge1$str$ptr + 2651168\n11  chromedriver                        0x00000001051f4640 cxxbridge1$str$ptr + 2509988\n12  chromedriver                        0x0000000105217668 cxxbridge1$str$ptr + 2653388\n13  chromedriver                        0x00000001051e5ddc cxxbridge1$str$ptr + 2450496\n14  chromedriver                        0x0000000105236ef0 cxxbridge1$str$ptr + 2782548\n15  chromedriver                        0x0000000105237070 cxxbridge1$str$ptr + 2782932\n16  chromedriver                        0x00000001052471ec cxxbridge1$str$ptr + 2848848\n17  libsystem_pthread.dylib             0x000000018ab7c2e4 _pthread_start + 136\n18  libsystem_pthread.dylib             0x000000018ab770fc thread_start + 8\n",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0001_20250914_113938.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": false,
+  "error_message": "Action failed: Message: invalid selector: An invalid or illegal selector was specified\n  (Session info: chrome=140.0.7339.133); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception\nStacktrace:\n0   chromedriver                        0x000000010524f674 cxxbridge1$str$ptr + 2882776\n1   chromedriver                        0x00000001052475a0 cxxbridge1$str$ptr + 2849796\n2   chromedriver                        0x0000000104d710dc _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73436\n3   chromedriver                        0x0000000104d76d94 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 97172\n4   chromedriver                        0x0000000104d790d8 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106200\n5   chromedriver                        0x0000000104d79180 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106368\n6   chromedriver                        0x0000000104db8044 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 364100\n7   chromedriver                        0x0000000104df966c _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631916\n8   chromedriver                        0x0000000104dac130 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315184\n9   chromedriver                        0x0000000105213ba4 cxxbridge1$str$ptr + 2638344\n10  chromedriver                        0x0000000105216dbc cxxbridge1$str$ptr + 2651168\n11  chromedriver                        0x00000001051f4640 cxxbridge1$str$ptr + 2509988\n12  chromedriver                        0x0000000105217668 cxxbridge1$str$ptr + 2653388\n13  chromedriver                        0x00000001051e5ddc cxxbridge1$str$ptr + 2450496\n14  chromedriver                        0x0000000105236ef0 cxxbridge1$str$ptr + 2782548\n15  chromedriver                        0x0000000105237070 cxxbridge1$str$ptr + 2782932\n16  chromedriver                        0x00000001052471ec cxxbridge1$str$ptr + 2848848\n17  libsystem_pthread.dylib             0x000000018ab7c2e4 _pthread_start + 136\n18  libsystem_pthread.dylib             0x000000018ab770fc thread_start + 8\n"
+}
+2025-09-14 11:40:13,196 - {
+  "step_number": 2,
+  "timestamp": "2025-09-14T11:40:13.191234",
+  "action": {
+    "type": "click",
+    "target": "a:contains('')",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Action failed: Message: invalid selector: An invalid or illegal selector was specified\n  (Session info: chrome=140.0.7339.133); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception\nStacktrace:\n0   chromedriver                        0x000000010524f674 cxxbridge1$str$ptr + 2882776\n1   chromedriver                        0x00000001052475a0 cxxbridge1$str$ptr + 2849796\n2   chromedriver                        0x0000000104d710dc _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73436\n3   chromedriver                        0x0000000104d76d94 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 97172\n4   chromedriver                        0x0000000104d790d8 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106200\n5   chromedriver                        0x0000000104d79180 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106368\n6   chromedriver                        0x0000000104db8044 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 364100\n7   chromedriver                        0x0000000104df966c _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631916\n8   chromedriver                        0x0000000104dac130 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315184\n9   chromedriver                        0x0000000105213ba4 cxxbridge1$str$ptr + 2638344\n10  chromedriver                        0x0000000105216dbc cxxbridge1$str$ptr + 2651168\n11  chromedriver                        0x00000001051f4640 cxxbridge1$str$ptr + 2509988\n12  chromedriver                        0x0000000105217668 cxxbridge1$str$ptr + 2653388\n13  chromedriver                        0x00000001051e5ddc cxxbridge1$str$ptr + 2450496\n14  chromedriver                        0x0000000105236ef0 cxxbridge1$str$ptr + 2782548\n15  chromedriver                        0x0000000105237070 cxxbridge1$str$ptr + 2782932\n16  chromedriver                        0x00000001052471ec cxxbridge1$str$ptr + 2848848\n17  libsystem_pthread.dylib             0x000000018ab7c2e4 _pthread_start + 136\n18  libsystem_pthread.dylib             0x000000018ab770fc thread_start + 8\n",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0002_20250914_113957.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": false,
+  "error_message": "Action failed: Message: invalid selector: An invalid or illegal selector was specified\n  (Session info: chrome=140.0.7339.133); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception\nStacktrace:\n0   chromedriver                        0x000000010524f674 cxxbridge1$str$ptr + 2882776\n1   chromedriver                        0x00000001052475a0 cxxbridge1$str$ptr + 2849796\n2   chromedriver                        0x0000000104d710dc _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73436\n3   chromedriver                        0x0000000104d76d94 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 97172\n4   chromedriver                        0x0000000104d790d8 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106200\n5   chromedriver                        0x0000000104d79180 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106368\n6   chromedriver                        0x0000000104db8044 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 364100\n7   chromedriver                        0x0000000104df966c _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631916\n8   chromedriver                        0x0000000104dac130 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315184\n9   chromedriver                        0x0000000105213ba4 cxxbridge1$str$ptr + 2638344\n10  chromedriver                        0x0000000105216dbc cxxbridge1$str$ptr + 2651168\n11  chromedriver                        0x00000001051f4640 cxxbridge1$str$ptr + 2509988\n12  chromedriver                        0x0000000105217668 cxxbridge1$str$ptr + 2653388\n13  chromedriver                        0x00000001051e5ddc cxxbridge1$str$ptr + 2450496\n14  chromedriver                        0x0000000105236ef0 cxxbridge1$str$ptr + 2782548\n15  chromedriver                        0x0000000105237070 cxxbridge1$str$ptr + 2782932\n16  chromedriver                        0x00000001052471ec cxxbridge1$str$ptr + 2848848\n17  libsystem_pthread.dylib             0x000000018ab7c2e4 _pthread_start + 136\n18  libsystem_pthread.dylib             0x000000018ab770fc thread_start + 8\n"
+}
+2025-09-14 11:40:31,357 - {
+  "step_number": 3,
+  "timestamp": "2025-09-14T11:40:31.345929",
+  "action": {
+    "type": "click",
+    "target": "a:contains('')",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Action failed: Message: invalid selector: An invalid or illegal selector was specified\n  (Session info: chrome=140.0.7339.133); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception\nStacktrace:\n0   chromedriver                        0x000000010524f674 cxxbridge1$str$ptr + 2882776\n1   chromedriver                        0x00000001052475a0 cxxbridge1$str$ptr + 2849796\n2   chromedriver                        0x0000000104d710dc _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73436\n3   chromedriver                        0x0000000104d76d94 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 97172\n4   chromedriver                        0x0000000104d790d8 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106200\n5   chromedriver                        0x0000000104d79180 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106368\n6   chromedriver                        0x0000000104db8044 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 364100\n7   chromedriver                        0x0000000104df966c _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631916\n8   chromedriver                        0x0000000104dac130 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315184\n9   chromedriver                        0x0000000105213ba4 cxxbridge1$str$ptr + 2638344\n10  chromedriver                        0x0000000105216dbc cxxbridge1$str$ptr + 2651168\n11  chromedriver                        0x00000001051f4640 cxxbridge1$str$ptr + 2509988\n12  chromedriver                        0x0000000105217668 cxxbridge1$str$ptr + 2653388\n13  chromedriver                        0x00000001051e5ddc cxxbridge1$str$ptr + 2450496\n14  chromedriver                        0x0000000105236ef0 cxxbridge1$str$ptr + 2782548\n15  chromedriver                        0x0000000105237070 cxxbridge1$str$ptr + 2782932\n16  chromedriver                        0x00000001052471ec cxxbridge1$str$ptr + 2848848\n17  libsystem_pthread.dylib             0x000000018ab7c2e4 _pthread_start + 136\n18  libsystem_pthread.dylib             0x000000018ab770fc thread_start + 8\n",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0003_20250914_114014.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": false,
+  "error_message": "Action failed: Message: invalid selector: An invalid or illegal selector was specified\n  (Session info: chrome=140.0.7339.133); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception\nStacktrace:\n0   chromedriver                        0x000000010524f674 cxxbridge1$str$ptr + 2882776\n1   chromedriver                        0x00000001052475a0 cxxbridge1$str$ptr + 2849796\n2   chromedriver                        0x0000000104d710dc _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73436\n3   chromedriver                        0x0000000104d76d94 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 97172\n4   chromedriver                        0x0000000104d790d8 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106200\n5   chromedriver                        0x0000000104d79180 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 106368\n6   chromedriver                        0x0000000104db8044 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 364100\n7   chromedriver                        0x0000000104df966c _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 631916\n8   chromedriver                        0x0000000104dac130 _RNvCslE4myv9Sbr3_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315184\n9   chromedriver                        0x0000000105213ba4 cxxbridge1$str$ptr + 2638344\n10  chromedriver                        0x0000000105216dbc cxxbridge1$str$ptr + 2651168\n11  chromedriver                        0x00000001051f4640 cxxbridge1$str$ptr + 2509988\n12  chromedriver                        0x0000000105217668 cxxbridge1$str$ptr + 2653388\n13  chromedriver                        0x00000001051e5ddc cxxbridge1$str$ptr + 2450496\n14  chromedriver                        0x0000000105236ef0 cxxbridge1$str$ptr + 2782548\n15  chromedriver                        0x0000000105237070 cxxbridge1$str$ptr + 2782932\n16  chromedriver                        0x00000001052471ec cxxbridge1$str$ptr + 2848848\n17  libsystem_pthread.dylib             0x000000018ab7c2e4 _pthread_start + 136\n18  libsystem_pthread.dylib             0x000000018ab770fc thread_start + 8\n"
+}
+2025-09-14 11:41:46,539 - {
+  "step_number": 1,
+  "timestamp": "2025-09-14T11:41:46.529380",
+  "action": {
+    "type": "click",
+    "target": "a",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Clicked a",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0001_20250914_114129.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": true,
+  "error_message": null
+}
+2025-09-14 11:42:03,922 - {
+  "step_number": 2,
+  "timestamp": "2025-09-14T11:42:03.909954",
+  "action": {
+    "type": "click",
+    "target": "a",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Clicked a",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0002_20250914_114147.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": true,
+  "error_message": null
+}
+2025-09-14 11:42:21,449 - {
+  "step_number": 3,
+  "timestamp": "2025-09-14T11:42:21.390979",
+  "action": {
+    "type": "click",
+    "target": "a",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Clicked a",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0003_20250914_114205.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": true,
+  "error_message": null
+}
+2025-09-14 11:42:37,869 - {
+  "step_number": 4,
+  "timestamp": "2025-09-14T11:42:37.865182",
+  "action": {
+    "type": "click",
+    "target": "a",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Clicked a",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0004_20250914_114222.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": true,
+  "error_message": null
+}
+2025-09-14 11:42:55,196 - {
+  "step_number": 5,
+  "timestamp": "2025-09-14T11:42:55.183632",
+  "action": {
+    "type": "click",
+    "target": "a",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Clicked a",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0005_20250914_114238.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": true,
+  "error_message": null
+}
+2025-09-14 11:43:12,855 - {
+  "step_number": 6,
+  "timestamp": "2025-09-14T11:43:12.851292",
+  "action": {
+    "type": "click",
+    "target": "a",
+    "value": null,
+    "coordinates": null,
+    "description": "Fallback click on link"
+  },
+  "result": "Clicked a",
+  "strategy": "breadth_first",
+  "screenshot_filename": "step_0006_20250914_114256.png",
+  "page_url": "https://www.zineps.ai/",
+  "page_title": "Zineps",
+  "elements_found": 87,
+  "success": true,
+  "error_message": null
+}

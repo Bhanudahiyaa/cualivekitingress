@@ -1,0 +1,475 @@
+{
+  "strategy": "breadth_first",
+  "target_url": "https://zineps.com",
+  "max_steps": 15,
+  "max_failures": 5,
+  "max_depth": 2,
+  "current_step": 15,
+  "failures_count": 1,
+  "visited_urls": [],
+  "queued_links": [],
+  "completed_actions": [],
+  "strategy_switches": [],
+  "crawl_graph": {
+    "nodes": [
+      {
+        "url": "https://www.zineps.ai/",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": null,
+        "visited_at": "2025-09-14T22:48:38.831388",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0001_20250914_224838.png",
+        "internal_links": [
+          "https://www.zineps.ai/",
+          "https://www.zineps.ai/shipping",
+          "https://www.zineps.ai/returns",
+          "https://www.zineps.ai/ai-shipping-intelligence",
+          "https://www.zineps.ai/partnerships",
+          "https://www.zineps.ai/support",
+          "https://www.zineps.ai/integrations#marketplaces",
+          "https://www.zineps.ai/integrations#carriers",
+          "https://www.zineps.ai/pricing",
+          "https://www.zineps.ai/knowledge-base",
+          "https://www.zineps.ai/#",
+          "https://www.zineps.ai/#",
+          "https://www.zineps.ai/knowledge-base/api-docs",
+          "https://www.zineps.ai/contact",
+          "https://www.zineps.ai/shipping",
+          "https://www.zineps.ai/shipping",
+          "https://www.zineps.ai/shipping",
+          "https://www.zineps.ai/integrations#marketplaces",
+          "https://www.zineps.ai/integrations#carriers",
+          "https://www.zineps.ai/returns",
+          "https://www.zineps.ai/returns",
+          "https://www.zineps.ai/returns",
+          "https://www.zineps.ai/support",
+          "https://www.zineps.ai/support",
+          "https://www.zineps.ai/support",
+          "https://www.zineps.ai/ai-shipping-intelligence",
+          "https://www.zineps.ai/ai-shipping-intelligence",
+          "https://www.zineps.ai/ai-shipping-intelligence",
+          "https://www.zineps.ai/ai-shipping-intelligence",
+          "https://www.zineps.ai/contact",
+          "https://www.zineps.ai/pricing",
+          "https://www.zineps.ai/integrations",
+          "https://www.zineps.ai/",
+          "https://www.zineps.ai/shipping",
+          "https://www.zineps.ai/returns",
+          "https://www.zineps.ai/support",
+          "https://www.zineps.ai/partnerships",
+          "https://www.zineps.ai/about-us",
+          "https://www.zineps.ai/careers",
+          "https://www.zineps.ai/privacy-policy",
+          "https://www.zineps.ai/terms"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/shipping",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/shipping",
+        "visited_at": "2025-09-14T22:49:43.855814",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0002_20250914_224843.png",
+        "internal_links": [
+          "https://www.zineps.ai/shipping#",
+          "https://www.zineps.ai/shipping#"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/returns",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/returns",
+        "visited_at": "2025-09-14T22:50:54.448105",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0003_20250914_224953.png",
+        "internal_links": [
+          "https://www.zineps.ai/returns#",
+          "https://www.zineps.ai/returns#"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/ai-shipping-intelligence",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/ai-shipping-intelligence",
+        "visited_at": "2025-09-14T22:52:02.191639",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0004_20250914_225101.png",
+        "internal_links": [
+          "https://www.zineps.ai/ai-shipping-intelligence#",
+          "https://www.zineps.ai/ai-shipping-intelligence#"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/partnerships",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/partnerships",
+        "visited_at": "2025-09-14T22:53:11.936927",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0005_20250914_225211.png",
+        "internal_links": [
+          "https://www.zineps.ai/partnerships#",
+          "https://www.zineps.ai/partnerships#"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/support",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/support",
+        "visited_at": "2025-09-14T22:54:22.842184",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0006_20250914_225321.png",
+        "internal_links": [
+          "https://www.zineps.ai/support#",
+          "https://www.zineps.ai/support#"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/integrations#marketplaces",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/integrations#marketplaces",
+        "visited_at": "2025-09-14T22:55:29.916965",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0007_20250914_225429.png",
+        "internal_links": [
+          "https://www.zineps.ai/integrations#",
+          "https://www.zineps.ai/integrations#"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/integrations#carriers",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/integrations#carriers",
+        "visited_at": "2025-09-14T22:56:36.860959",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0008_20250914_225536.png",
+        "internal_links": [],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/pricing",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/pricing",
+        "visited_at": "2025-09-14T22:56:46.050026",
+        "status": "error",
+        "error_type": "captcha",
+        "error_message": "Captcha detected on page",
+        "screenshot_path": "step_0009_20250914_225645.png",
+        "internal_links": [],
+        "external_links": []
+      },
+      {
+        "url": "https://www.zineps.ai/knowledge-base",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/knowledge-base",
+        "visited_at": "2025-09-14T22:57:50.319390",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0010_20250914_225649.png",
+        "internal_links": [
+          "https://www.zineps.ai/knowledge-base",
+          "https://www.zineps.ai/knowledge-base#",
+          "https://www.zineps.ai/knowledge-base#",
+          "https://www.zineps.ai/knowledge-base#",
+          "https://www.zineps.ai/knowledge-base#"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/#",
+        "visited_at": "2025-09-14T22:59:01.769535",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0011_20250914_225758.png",
+        "internal_links": [],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/#",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/#",
+        "visited_at": "2025-09-14T23:00:10.999945",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0012_20250914_225907.png",
+        "internal_links": [
+          "https://www.zineps.ai/#",
+          "https://www.zineps.ai/#"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/knowledge-base/api-docs",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/knowledge-base/api-docs",
+        "visited_at": "2025-09-14T23:01:18.481234",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0013_20250914_230017.png",
+        "internal_links": [
+          "https://www.zineps.ai/knowledge-base/api-docs#",
+          "https://www.zineps.ai/knowledge-base/api-docs#",
+          "https://www.zineps.ai/knowledge-base/api-docs",
+          "https://www.zineps.ai/knowledge-base/api-docs#1",
+          "https://www.zineps.ai/knowledge-base/api-docs#2",
+          "https://www.zineps.ai/knowledge-base/api-docs#3",
+          "https://www.zineps.ai/knowledge-base/api-docs#4",
+          "https://www.zineps.ai/knowledge-base/api-docs#5",
+          "https://www.zineps.ai/knowledge-base/api-docs#6",
+          "https://www.zineps.ai/knowledge-base/api-docs#7",
+          "https://www.zineps.ai/knowledge-base/api-docs#8",
+          "https://www.zineps.ai/knowledge-base/api-docs#9"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://app.zineps.com/scalar/",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/contact",
+        "title": "Zineps",
+        "depth": 0,
+        "parent_url": "https://www.zineps.ai/contact",
+        "visited_at": "2025-09-14T23:02:27.337618",
+        "status": "success",
+        "error_type": null,
+        "error_message": null,
+        "screenshot_path": "step_0014_20250914_230126.png",
+        "internal_links": [
+          "https://www.zineps.ai/contact#",
+          "https://www.zineps.ai/contact#",
+          "https://www.zineps.ai/blog"
+        ],
+        "external_links": [
+          "https://blog.zineps.com/blog/",
+          "https://app.zineps.com/Account/login",
+          "https://linkedin.com/company/zineps",
+          "https://twitter.com/zineps",
+          "https://app.zineps.com/Account/Register",
+          "https://www.zineps.com/blog/",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam",
+          "https://maps.google.com/?q=Herengracht+141+Amsterdam"
+        ]
+      },
+      {
+        "url": "https://www.zineps.ai/pricing",
+        "title": "Zineps",
+        "depth": 1,
+        "parent_url": "https://www.zineps.ai/pricing",
+        "visited_at": "2025-09-14T23:02:39.440353",
+        "status": "error",
+        "error_type": "captcha",
+        "error_message": "Captcha detected on page",
+        "screenshot_path": "step_0015_20250914_230238.png",
+        "internal_links": [],
+        "external_links": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "https://www.zineps.ai/shipping",
+        "to": "https://www.zineps.ai/shipping"
+      },
+      {
+        "from": "https://www.zineps.ai/returns",
+        "to": "https://www.zineps.ai/returns"
+      },
+      {
+        "from": "https://www.zineps.ai/ai-shipping-intelligence",
+        "to": "https://www.zineps.ai/ai-shipping-intelligence"
+      },
+      {
+        "from": "https://www.zineps.ai/partnerships",
+        "to": "https://www.zineps.ai/partnerships"
+      },
+      {
+        "from": "https://www.zineps.ai/support",
+        "to": "https://www.zineps.ai/support"
+      },
+      {
+        "from": "https://www.zineps.ai/integrations#marketplaces",
+        "to": "https://www.zineps.ai/integrations#marketplaces"
+      },
+      {
+        "from": "https://www.zineps.ai/integrations#carriers",
+        "to": "https://www.zineps.ai/integrations#carriers"
+      },
+      {
+        "from": "https://www.zineps.ai/pricing",
+        "to": "https://www.zineps.ai/pricing"
+      },
+      {
+        "from": "https://www.zineps.ai/knowledge-base",
+        "to": "https://www.zineps.ai/knowledge-base"
+      },
+      {
+        "from": "https://www.zineps.ai/#",
+        "to": "https://www.zineps.ai/"
+      },
+      {
+        "from": "https://www.zineps.ai/#",
+        "to": "https://www.zineps.ai/#"
+      },
+      {
+        "from": "https://www.zineps.ai/knowledge-base/api-docs",
+        "to": "https://www.zineps.ai/knowledge-base/api-docs"
+      },
+      {
+        "from": "https://www.zineps.ai/contact",
+        "to": "https://www.zineps.ai/contact"
+      },
+      {
+        "from": "https://www.zineps.ai/pricing",
+        "to": "https://www.zineps.ai/pricing"
+      }
+    ],
+    "total_pages_found": 0,
+    "total_pages_visited": 15,
+    "coverage_percentage": 26.785714285714285,
+    "errors_found": 2,
+    "captchas_encountered": 2,
+    "created_at": "2025-09-14T22:48:28.371446",
+    "last_updated": "2025-09-14T23:02:39.440496"
+  },
+  "created_at": "2025-09-14T22:48:28.371467",
+  "last_updated": "2025-09-14T22:48:28.371468"
+}

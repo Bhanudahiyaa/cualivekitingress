@@ -1,0 +1,77 @@
+{
+  "test_session": {
+    "target_url": "https://zineps.com",
+    "start_time": 1757894404.848259,
+    "end_time": 1757894783.933585,
+    "duration": 379.0853259563446,
+    "total_pages_tested": 4,
+    "total_failures": 3,
+    "test_mode": "Hybrid QA Testing (Structured + Exploratory)"
+  },
+  "coverage_metrics": {
+    "pages_discovered": 43,
+    "pages_tested": 4,
+    "coverage_percentage": 9.30232558139535,
+    "structured_tests_completed": 1,
+    "exploratory_tests_completed": 3
+  },
+  "severity_classification": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "test_categories": {
+    "landing_page": {
+      "tested": true,
+      "issues": 0
+    },
+    "navigation": {
+      "tested": true,
+      "issues": 0
+    },
+    "forms": {
+      "tested": true,
+      "issues": 0
+    },
+    "media": {
+      "tested": true,
+      "issues": 0
+    },
+    "performance": {
+      "tested": true,
+      "issues": 0
+    },
+    "security": {
+      "tested": true,
+      "issues": 0
+    },
+    "accessibility": {
+      "tested": true,
+      "issues": 0
+    }
+  },
+  "issues_summary": [],
+  "recommendations": [
+    {
+      "category": "Coverage",
+      "priority": "High",
+      "recommendation": "Site coverage is only 9.3%. Consider extending test duration or increasing max_steps to test more pages."
+    },
+    {
+      "category": "Performance",
+      "priority": "Medium",
+      "recommendation": "Test session took longer than 5 minutes. Consider optimizing test execution or site performance."
+    },
+    {
+      "category": "Reliability",
+      "priority": "High",
+      "recommendation": "High error rate (75.0%). Review site stability and error handling."
+    }
+  ],
+  "recording_info": {
+    "video_file": "/tmp/autonomous_navigation_full.mp4",
+    "screenshots_dir": "qa_human_logs/screenshots",
+    "logs_dir": "qa_human_logs"
+  }
+}

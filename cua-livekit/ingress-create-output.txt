@@ -1,0 +1,10 @@
+Using dev credentials
+{
+  "url":  "rtmp://livekit-ingress:1935/x",
+  "name":  "test_ingress",
+  "roomName":  "test_room",
+  "participantIdentity":  "cua_ingest",
+  "participantName":  "CUA Ingress Test"
+}
+IngressID: IN_RguMcts7i3vt Status: ENDPOINT_INACTIVE
+URL: rtmp://livekit-ingress:1935/x Stream Key: Q2vosRqSEMha

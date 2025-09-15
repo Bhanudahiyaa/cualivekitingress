@@ -1,0 +1,4 @@
+2025-09-14 11:38:33,206 - ERROR - Step 1 error: Object of type ActionType is not JSON serializable
+2025-09-14 11:38:33,221 - ERROR - Navigation failed: Object of type ActionType is not JSON serializable
+2025-09-14 11:43:29,934 - ERROR - Step 7 error: HTTPConnectionPool(host='localhost', port=62875): Max retries exceeded with url: /session/a934193f2c93e23259c5f598d5799bda/url (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x11c0445a0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-09-14 11:43:29,936 - ERROR - Navigation failed: HTTPConnectionPool(host='localhost', port=62875): Max retries exceeded with url: /session/a934193f2c93e23259c5f598d5799bda/url (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x11c045040>: Failed to establish a new connection: [Errno 61] Connection refused'))

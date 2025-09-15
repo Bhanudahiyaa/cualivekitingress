@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    "CrawlNode(url='https://zineps.com', title='Zineps', depth='qa_human_logs/screenshots/step_0002_20250915_012312.png', parent_url=[], visited_at='2025-09-15T01:23:13.162166', status=['https://www.zineps.ai/', 'https://www.zineps.ai/shipping', 'https://www.zineps.ai/returns', 'https://www.zineps.ai/ai-shipping-intelligence', 'https://www.zineps.ai/partnerships', 'https://www.zineps.ai/support', 'https://www.zineps.ai/integrations#marketplaces', 'https://www.zineps.ai/integrations#carriers', 'https://www.zineps.ai/pricing', 'https://www.zineps.ai/knowledge-base', 'https://www.zineps.ai/#', 'https://www.zineps.ai/#', 'https://blog.zineps.com/blog/', 'https://www.zineps.ai/knowledge-base/api-docs', 'https://app.zineps.com/Account/login', 'https://app.zineps.com/Account/Register', 'https://www.zineps.ai/contact', 'https://app.zineps.com/Account/Register', 'https://www.zineps.ai/shipping', 'https://www.zineps.ai/shipping', 'https://www.zineps.ai/shipping', 'https://www.zineps.ai/integrations#marketplaces', 'https://www.zineps.ai/integrations#carriers', 'https://app.zineps.com/Account/Register', 'https://www.zineps.ai/returns', 'https://www.zineps.ai/returns', 'https://www.zineps.ai/returns', 'https://app.zineps.com/Account/Register', 'https://www.zineps.ai/support', 'https://www.zineps.ai/support', 'https://www.zineps.ai/support', 'https://www.zineps.ai/ai-shipping-intelligence', 'https://www.zineps.ai/ai-shipping-intelligence', 'https://www.zineps.ai/ai-shipping-intelligence', 'https://www.zineps.ai/ai-shipping-intelligence', 'https://app.zineps.com/Account/Register', 'https://app.zineps.com/Account/Register', 'https://www.zineps.ai/contact', 'https://www.zineps.ai/pricing', 'https://www.zineps.ai/integrations', 'https://www.zineps.ai/', 'https://www.zineps.ai/shipping', 'https://www.zineps.ai/returns', 'https://www.zineps.ai/support', 'https://www.zineps.ai/partnerships', 'https://www.zineps.ai/about-us', 'https://www.zineps.com/blog/', 'https://www.zineps.ai/careers', 'https://www.zineps.ai/privacy-policy', 'https://www.zineps.ai/terms', 'https://maps.google.com/?q=Herengracht+141+Amsterdam', 'https://maps.google.com/?q=Herengracht+141+Amsterdam'], error_type=None, error_message=None, screenshot_path=None, internal_links=[], external_links=[])"
+  ],
+  "edges": [],
+  "total_pages_found": 0,
+  "total_pages_visited": 1,
+  "coverage_percentage": 0.0,
+  "errors_found": 0,
+  "captchas_encountered": 0,
+  "created_at": "2025-09-15T01:17:16.416516",
+  "last_updated": "2025-09-15T01:23:13.174241"
+}

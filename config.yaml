@@ -1,0 +1,35 @@
+site:
+  target_url: "https://zineps.com"
+  max_steps: 200
+  max_failures: 20
+  max_depth: 5
+
+streaming:
+  stream_key: "qa_human_test"
+  rtmp_url: "rtmp://127.0.0.1:1935/x/"
+  output_file: "/tmp/qa_test_run_{timestamp}.mp4"
+
+human_behavior:
+  mouse_speed: "normal" # slow, normal, fast
+  typing_speed: "normal" # slow, normal, fast
+  scroll_behavior: "human" # human, instant
+  error_rate: 0.05 # 5% chance of typing errors
+  pause_min: 0.5
+  pause_max: 2.0
+
+strategies:
+  initial: "breadth_first"
+  fallback: "depth_first"
+  targeted: "targeted"
+
+thresholds:
+  max_retries: 3
+  error_threshold: 5
+  captcha_threshold: 2
+
+
+
+
+
+
+

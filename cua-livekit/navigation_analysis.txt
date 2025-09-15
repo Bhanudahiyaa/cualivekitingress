@@ -1,0 +1,10 @@
+/tmp/frames/frame_0001.png: Frame 1: Initial desktop capture showing CUA Ubuntu container desktop. File size: 323,489 bytes. This marks the start of automated Zineps.com navigation.
+/tmp/frames/frame_0002.png: Frame frame_0002.png: Desktop capture during Google search phase. Browser is loading Google and searching for zineps.com. File size: 323,489 bytes.
+/tmp/frames/frame_0003.png: Frame frame_0003.png: Desktop capture during Google search phase. Browser is loading Google and searching for zineps.com. File size: 323,489 bytes.
+/tmp/frames/frame_0004.png: Frame frame_0004.png: Desktop capture during Zineps.com navigation. Browser found and clicked Zineps link, page is loading. File size: 323,489 bytes.
+/tmp/frames/frame_0005.png: Frame frame_0005.png: Desktop capture during Zineps.com navigation. Browser found and clicked Zineps link, page is loading. File size: 323,489 bytes.
+/tmp/frames/frame_0006.png: Frame frame_0006.png: Desktop capture during Zineps.com exploration. Browser is scrolling and exploring different pages. File size: 323,489 bytes.
+/tmp/frames/frame_0007.png: Frame frame_0007.png: Desktop capture during Zineps.com exploration. Browser is scrolling and exploring different pages. File size: 323,489 bytes.
+/tmp/frames/frame_0008.png: Frame frame_0008.png: Desktop capture during Zineps.com exploration. Browser is scrolling and exploring different pages. File size: 323,489 bytes.
+/tmp/frames/frame_0009.png: Frame frame_0009.png: Desktop capture during Zineps.com exploration. Browser is scrolling and exploring different pages. File size: 350,740 bytes.
+/tmp/frames/frame_0010.png: Frame frame_0010.png: Desktop capture during Zineps.com exploration. Browser is scrolling and exploring different pages. File size: 350,740 bytes.

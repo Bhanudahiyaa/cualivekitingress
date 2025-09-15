@@ -1,0 +1,14 @@
+Autonomous Navigation Summary
+============================
+
+Target URL: https://zineps.com
+Total Steps: 3
+Successful Steps: 0
+Failed Steps: 3
+Strategy Switches: 1
+Duration: 80.74 seconds
+
+Strategy Switches:
+  breadth_first -> depth_first: Fallback strategy switch
+
+Page Summaries:

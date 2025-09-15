@@ -1,0 +1,22 @@
+# LiveKit API and SDK
+livekit-api>=1.0.5
+livekit-protocol>=1.0.5
+
+# Video processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Async and networking
+aiohttp>=3.8.0
+asyncio-mqtt>=0.11.0
+
+# Logging and utilities
+loguru>=0.7.0
+pydantic>=2.0.0
+
+# JWT token handling
+PyJWT>=2.8.0
+
+# AI/ML libraries
+dspy-ai>=2.0.0
+

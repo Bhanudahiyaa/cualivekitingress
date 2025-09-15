@@ -1,0 +1,9 @@
+port: ${LIVEKIT_PORT}
+bind_addresses:
+  - 0.0.0.0
+
+redis:
+  address: "${REDIS_HOST}:${REDIS_PORT}"
+
+ingress:
+  rtmp_base_url: "${RTMP_BASE}/x"

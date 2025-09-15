@@ -1,0 +1,39 @@
+# Autonomous Web Navigator Requirements
+
+# Selenium for browser control
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# DSPy for AI reasoning
+dspy-ai>=2.0.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Data handling
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Logging and utilities
+loguru>=0.7.0
+pydantic>=2.0.0
+
+# Async support
+asyncio-mqtt>=0.11.0
+
+# Optional: Enhanced browser automation
+playwright>=1.40.0
+
+# Optional: Advanced image analysis
+opencv-python>=4.8.0
+
+# Optional: Better element detection
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+
+
+
+
+
+
